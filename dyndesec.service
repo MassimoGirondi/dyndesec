@@ -1,0 +1,12 @@
+[Unit]
+Description=Update DNS records for desec.io
+
+[Service]
+ExecStart=/opt/dyndesec/update.sh
+Restart=on-failure
+RestartSec=5s
+StartLimitInterval=1min
+StartLimitBurst=2
+
+[Install]
+WantedBy=multi-user.target
