@@ -16,3 +16,12 @@ Then copy `EXAMPLE.config.sh`  to `config.sh`, and fill in your details.
 Finally, `bash  install.sh` will copy the folder to `/opt` and install the service.
 
 Check the status with `sudo systemctl status dyndesec.service`
+
+
+# License
+
+The scripts in this repository are distributed under the GNU GPL v3 license.
+
+(C) 2025 Massimo Girondi GNU GPL v3
+
+See [LICENSE](LICENSE).
